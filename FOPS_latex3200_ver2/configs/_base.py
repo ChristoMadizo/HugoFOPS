@@ -1,0 +1,10 @@
+QDRANT_HOST     = "localhost"
+QDRANT_PORT     = 6333
+EMBEDDING_MODEL = "/home/hugo/kontenery/backend/models/paraphrase-multilingual-MiniLM-L12-v2"
+MIN_IMAGE_SIZE  = 50       # px – filtruj mikroikonki; tabelki ostrzeżeń BHP zostawiamy
+CHUNK_SIZE      = 1000
+CHUNK_OVERLAP   = 50
+OLLAMA_MODEL    = "qwen3:8b"
+TOP_K           = 8
+PORT            = 8011
+OLLAMA_HOST     = "http://hzpav-35-252-88-233.run.pinggy-free.link"
